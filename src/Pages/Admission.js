@@ -6,7 +6,7 @@ function Admission(){
 return (
     <>
     <NavBar />
-    <div className="admission">
+    <div className="sec-bg">
            <h1>Admission on Progress</h1>
     </div>
 

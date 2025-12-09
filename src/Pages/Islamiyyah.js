@@ -7,24 +7,22 @@ function Islamiyyah() {
 return(
    <>
   <NavBar />
-  <div className="admission">
+  <div className="sec-bg">
            <h1>Islamiyyah Training</h1>
     </div>
-  <div className="admission-col">
-      <div className="admission-row">
-      <h2>About Islamiyyah Training</h2>
-      <p>Our Islamiyya Section provides quality Islamic education alongside standard
+     <div className="sections adm">
+       <h1>About Islamiyyah Training</h1>
+       <p>Our Islamiyya Section provides quality Islamic education alongside standard
          Western academic learning. We are committed to nurturing spiritually grounded,
           disciplined, and morally upright students through structured Islamic learning
          programs tailored to different age categories. This section ensures that every 
          learner receives balanced moral, religious, and academic development
           rooted in Islamic values and knowledge.</p>
-    <h3>Mission of the Islamiyya Section</h3>
 <p>Our mission is to provide a supportive Islamic learning environment that strengthens students' faith, guides them toward righteous living, and equips them with knowledge that supports both religious practice and academic success.</p>
 
+  <div className="sections-col">
+      <div className="sections-row">
  <h3>Areas of Study</h3>
-<p>We offer comprehensive Islamic studies taught by qualified and experienced Islamic scholars:</p>
-<p>Islamic Knowledge Offered Includes:</p>
 <ol>
 <li>Qur'an Recitation and Memorization (Hifz)</li>
 <li>Tajweed (Rules of Qur'anic Recitation)</li>
@@ -37,7 +35,9 @@ return(
 </ol>
 <p>Programs are designed for early learners, intermediate students,
    and advanced classes.</p>
+   </div>
 
+<div className="sections-row">
   <h3>Qur'an Studies (Tilawah & Hifz)</h3>
 <p>Students receive personalized Qur'anic training including:</p>
 <ul>
@@ -48,7 +48,9 @@ return(
 <li>Group and individual recitation</li>
 <li>Exceptional students are guided toward full Qur'an memorization.</li>
 </ul>
+</div>
 
+<div className="sections-row">
 <h3>Why Choose Our Islamiyya Section?</h3>
 <ol>
 <li>Structured Qur'an memorization levels</li>
@@ -58,16 +60,13 @@ return(
 <li>Engaging activities and events</li>
 <li>A disciplined and respectful environment</li>
 </ol>
-
+</div>
+      </div>
 <p>Our Islamiyya Section builds not just students but spiritually conscious leaders grounded 
   in the teachings of the Qur'an and Sunnah.</p>
   <p><i>Learn more from our timetable, teachers' profile, curriculum outline, and class categories.</i></p>
 
-       <Link className="link" to="/"><button className="btn">Back to Home</button></Link>
-      </div>  
-      <div className="admission-row">
-          <img src={image3} />
-      </div>
+       <Link className="link" to="/"><button className="btn">Back to Home</button></Link>  
       </div>
       <Footer />
       </>

@@ -199,9 +199,9 @@ nav{
 
 
             /* About Us */
-.admission{
-    background:linear-gradient(rgba(0, 0, 0, 0.5)), url(../src/Components/Assets/image2.jpg);
-    background-position: center;
+.sec-bg{
+    background:linear-gradient(rgba(0, 0, 0, 0.5)), url(../src/Components/Assets/image3.jpg);
+    background-position: top;
     color: white;
     font-size: 30px;
     width: 100%;
@@ -211,6 +211,17 @@ nav{
     flex-direction: column;
     justify-content: center;
     font-family:Arial, Helvetica, sans-serif;
+}
+.nursery{
+    background:linear-gradient(rgba(0, 0, 0, 0.5)), url(../src/Components/Assets/image4.jpg);
+}
+.primary{
+    background:linear-gradient(rgba(0, 0, 0, 0.5)), url(../src/Components/Assets/image11.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.secondary{
+    background:linear-gradient(rgba(0, 0, 0, 0.5)), url(../src/Components/Assets/image3.jpg);
 }
 .admission-col{
     display: flex;
@@ -224,6 +235,13 @@ nav{
 .admission-row img{
      width: 500px;
 }
-.admission-row h3{
-    padding-top: 10px;
+.adm .sections-row h3{
+    font-size: 27px;
+}
+.adm .sections-row{
+    text-align: left;
+    padding: 50px;
+}
+.adm .sections-row p{
+   font-size: 16px;
 }

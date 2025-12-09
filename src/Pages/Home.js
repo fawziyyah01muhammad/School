@@ -1,5 +1,7 @@
 import NavBar from "../Components/NavBar";
 import image2 from "../Components/Assets/image2.jpg";
+import image8 from "../Components/Assets/image8.jpg";
+import image11 from "../Components/Assets/image11.jpg";
 import Footer from "../Components/Footer";
 import { Link } from "react-router-dom";
 
@@ -95,14 +97,14 @@ return(
                  <Link to="#">See Gallery</Link>
         </div>
                 <div className="sections-row">
-                 <img src={image2} alt="Students" className="std" /> 
+                 <img src={image11} alt="Students" className="std" /> 
             <h3>Innovative STEAM</h3>
             <p>Building 21st-century skills with <br /> hands-on Science, 
                 Technology, <br /> Engineering, Arts, and Mathematics <br /> projects.</p>
         <Link to="#">See Gallery</Link>
         </div>
                 <div className="sections-row">
-                 <img src={image2} alt="Students" className="std" /> 
+                 <img src={image8} alt="Students" className="std" /> 
             <h3>Academic Excellence</h3>
             <p>Consistently high exam results and university placements,
                  preparing students for global success.</p>

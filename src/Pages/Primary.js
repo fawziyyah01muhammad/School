@@ -7,16 +7,19 @@ function Primary() {
 return(
   <>
   <NavBar />
-  <div className="admission">
+  <div className="sec-bg primary">
            <h1>Primary Section</h1>
     </div>
-  <div className="admission-col">
-      <div className="admission-row">
-      <h2>About Primary Section</h2>
-      <p>Our Primary Section provides a strong educational foundation that prepares
+
+  <div className="sections adm">
+       <h1>Welcome to Primary Section</h1>
+              <p>Our Primary Section provides a strong educational foundation that prepares
          pupils academically, socially, and emotionally. With dedicated teachers, 
          interactive lessons, and a well-structured curriculum, pupils develop 
          confidence and essential life skills needed for future learning stages.</p>
+
+  <div className="sections-col">
+      <div className="sections-row">
 <h3>Core Academic Areas</h3>
 <p>Our curriculum covers:</p>
 <ol>
@@ -27,7 +30,10 @@ return(
 <li>Cultural & Creative Arts</li>
 <li>Basic Computing and ICT Awareness</li>
 </ol>
-<h3>Learning Approach</h3>
+   </div>
+
+<div className="sections-row">
+  <h3>Learning Approach</h3>
 <p>Teaching and learning in the primary section are child-friendly, exploratory, and collaborative. We focus on:</p>
 <ol>
 <li>Activity-based learning</li>
@@ -35,6 +41,9 @@ return(
 <li>Continuous assessments and evaluations</li>
 <li>Critical thinking and problem-solving skills</li>
 </ol>
+</div>
+
+<div className="sections-row">
 <h3>Co-Curricular Activities</h3>
 <p>We encourage creativity, talent, and physical growth through:</p>
 <ol>
@@ -43,7 +52,11 @@ return(
 <li>Music, drama, and cultural presentations</li>
 <li>Excursions and educational visits</li>
 </ol>
+</div>
+</div>
 
+<div className="sections-col">
+<div className="sections-row">
 <h3>Child Development Goals</h3>
 <p>By the end of the Primary Section, pupils are expected to:</p>
 <ol>
@@ -53,6 +66,19 @@ return(
 <li>Acquire basic ICT knowledge</li>
 <li>Be fully prepared for Junior Secondary School</li>
 </ol>
+</div>
+
+<div className="sections-row">
+<h3>Social & Emotional Growth</h3>
+<ol>
+<li>Build positive peer relationships</li>
+<li>Develop sharing and caring habits</li>
+<li>Grow self-confidence and independence</li>
+<li>Understand basic classroom routines</li>
+</ol>
+</div>
+
+<div className="sections-row">
 <h3>Learning Environment</h3>
 <p>Our primary learning environment features:</p>
 <ol>
@@ -61,11 +87,9 @@ return(
 <li>Safe and supportive learning spaces</li>
 <li>Qualified and caring educators</li>
 </ol>
+</div>
+      </div>
        <Link className="link" to="/"><button className="btn">Back to Home</button></Link>
-      </div>
-      <div className="admission-row">
-          <img src={image10} />
-      </div>
       </div>
       <Footer />
       </>
